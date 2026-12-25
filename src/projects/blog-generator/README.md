@@ -78,7 +78,7 @@ This will start the Firecrawl MCP proxy on `http://localhost:4000/mcp`.
 
 ```bash
 # Set your Firecrawl API key
-export FIRECRAWL_API_KEY="fc-a714655fe4e94a0086be8c2c7d5bf759"
+export FIRECRAWL_API_KEY="<your-firecrawl-api-key>"
 
 # Start the proxy
 mcp-proxy --port 4000 --shell "npx -y firecrawl-mcp"
