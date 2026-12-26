@@ -68,6 +68,9 @@ The `02-url-to-markdown` agent uses Firecrawl MCP for web scraping. Since Firecr
 # Install mcp-proxy globally
 npm install -g mcp-proxy
 
+# Set your Firecrawl API key
+export FIRECRAWL_API_KEY="<your-firecrawl-api-key>"
+
 # Run the proxy script
 ./start-firecrawl-proxy.sh
 ```
@@ -78,7 +81,7 @@ This will start the Firecrawl MCP proxy on `http://localhost:4000/mcp`.
 
 ```bash
 # Set your Firecrawl API key
-export FIRECRAWL_API_KEY="fc-a714655fe4e94a0086be8c2c7d5bf759"
+export FIRECRAWL_API_KEY="<your-firecrawl-api-key>"
 
 # Start the proxy
 mcp-proxy --port 4000 --shell "npx -y firecrawl-mcp"
@@ -121,14 +124,11 @@ npx inkeep pull --config ../../../src/inkeep.config.ts
 
 ### Firecrawl API Key
 
-The Firecrawl API key is currently hardcoded in:
-- `tools/firecrawl-mcp.ts` (for proxy configuration)
-- `start-firecrawl-proxy.sh` (for running the proxy)
+The proxy reads your key from the `FIRECRAWL_API_KEY` environment variable. Don't write it into a file that is committed.
 
 For production use, consider:
-1. Moving the API key to environment variables
-2. Using Inkeep's credential management system
-3. Setting up environment-specific configurations
+1. Using Inkeep's credential management system
+2. Setting up environment-specific configurations
 
 ### Project Models
 

@@ -4,7 +4,7 @@ import { mcpTool } from "@inkeep/agents-sdk";
 // for the Visual Builder. You have two options:
 //
 // Option 1: Run mcp-proxy locally:
-//   FIRECRAWL_API_KEY=fc-a714655fe4e94a0086be8c2c7d5bf759 \
+//   FIRECRAWL_API_KEY=<your-firecrawl-api-key> \
 //   mcp-proxy --port 4000 --shell "npx -y firecrawl-mcp"
 //
 // Option 2: Use the Firecrawl remote MCP server if available
