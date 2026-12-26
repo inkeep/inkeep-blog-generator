@@ -85,7 +85,6 @@ pnpm install
 cp .env.example .env
 # Edit .env and add your API keys:
 # - ANTHROPIC_API_KEY
-# - FIRECRAWL_API_KEY (in the start-firecrawl-proxy.sh script)
 ```
 
 ### Running the Project
@@ -102,6 +101,7 @@ This starts:
 
 2. **Start Firecrawl MCP proxy:**
 ```bash
+export FIRECRAWL_API_KEY="<your-firecrawl-api-key>"
 cd src/projects/blog-generator
 ./start-firecrawl-proxy.sh
 ```
@@ -144,6 +144,7 @@ The project uses Firecrawl MCP for web scraping. You have two options:
 npm install -g mcp-proxy
 
 # Run the provided script
+export FIRECRAWL_API_KEY="<your-firecrawl-api-key>"
 cd src/projects/blog-generator
 ./start-firecrawl-proxy.sh
 ```
